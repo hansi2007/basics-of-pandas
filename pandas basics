@@ -1,0 +1,35 @@
+import pandas as pd
+
+import numpy as np
+
+pd.Series()
+i=[10,20,30]
+pd.Series(i)
+
+np.array([10,20,30])
+
+l=[10,20,30]
+pd.Series(l)
+
+d={"a":10,"b":20}
+pd.Series(d)
+
+
+import pandas as pd
+
+data={"name":["abi","anu","ajay"],"roll no":[20,30,40],"age":[25,35,45]}
+df=pd.DataFrame(data)
+print(df)
+
+df.info
+
+data.keys()
+
+df.shape
+
+df.loc[0]
+
+df.drop("age",axis=1)
+
+
+
